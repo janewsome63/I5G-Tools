@@ -5,7 +5,7 @@ single_input_settings = ['v0.6.0b', 'v0.6.1b', 'v0.6.1.1b', 'v0.6.1.2b', 'v0.6.2
                        'v0.7.1b', 'v0.7.1.1b', 'v0.8.0b', 'v0.8.1b', 'v0.8.2b', 'v0.8.3b', 'v0.8.4b', 'v0.8.5b']
 fixed_audio_files_settings = []
 fixed_audio_files_settings.extend(single_input_settings)
-fixed_audio_files_settings.extend(['v0.9.0b', 'v0.9.1b'])
+fixed_audio_files_settings.extend(['v0.9.0b', 'v0.9.1b', 'v0.9.2b'])
 compatible_settings = ['v0.10.0b']
 
 lang = {
